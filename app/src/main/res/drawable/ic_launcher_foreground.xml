@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Dashed outer circle resembling high-tech target -->
+    <path
+        android:pathData="M 54, 18 A 36, 36 0 1, 1 53.99, 18"
+        android:strokeColor="#D2BBFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+        
+    <!-- Sleek stylized 'A' letter representing AFI -->
+    <path
+        android:pathData="M34,76 L54,30 L74,76 M42,59 L66,59"
+        android:strokeColor="#4CD7F6"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+</vector>

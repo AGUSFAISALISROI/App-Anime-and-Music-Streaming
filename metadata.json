@@ -1,0 +1,6 @@
+{
+  "name": "AFI Corporation",
+  "description": "A high-fidelity mobile gaming and animation streaming ecosystem for the AFI community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
